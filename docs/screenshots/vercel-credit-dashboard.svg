@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#f8fafc"/>
+  <rect x="72" y="56" width="1296" height="238" fill="#ffffff" stroke="#d8dee9"/>
+  <text x="112" y="112" font-family="Segoe UI, Arial" font-size="18" font-weight="800" fill="#0f766e">PYTHON | SCIKIT-LEARN | VERCEL</text>
+  <text x="112" y="180" font-family="Segoe UI, Arial" font-size="64" font-weight="900" fill="#14213d">Credit &amp; Fraud ML Studio</text>
+  <text x="112" y="226" font-family="Segoe UI, Arial" font-size="24" fill="#5b667a">Real-time credit default and payment fraud scoring with analyst actions.</text>
+  <rect x="990" y="92" width="300" height="52" rx="8" fill="#ffffff" stroke="#d8dee9"/>
+  <text x="1012" y="125" font-family="Segoe UI, Arial" font-size="18" fill="#5b667a">Credit ROC-AUC</text>
+  <text x="1222" y="126" font-family="Segoe UI, Arial" font-size="24" font-weight="900" fill="#14213d">0.86</text>
+  <rect x="990" y="158" width="300" height="52" rx="8" fill="#ffffff" stroke="#d8dee9"/>
+  <text x="1012" y="191" font-family="Segoe UI, Arial" font-size="18" fill="#5b667a">Fraud ROC-AUC</text>
+  <text x="1222" y="192" font-family="Segoe UI, Arial" font-size="24" font-weight="900" fill="#14213d">0.94</text>
+  <rect x="72" y="334" width="780" height="470" rx="8" fill="#ffffff" stroke="#d8dee9"/>
+  <rect x="110" y="374" width="150" height="42" rx="21" fill="#ecfdf5" stroke="#0f766e"/>
+  <text x="134" y="401" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#0f766e">Credit Risk</text>
+  <rect x="282" y="374" width="150" height="42" rx="21" fill="#ffffff" stroke="#d8dee9"/>
+  <text x="306" y="401" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#334155">Fraud Risk</text>
+  <g fill="#ffffff" stroke="#d8dee9">
+    <rect x="110" y="452" width="320" height="58" rx="6"/>
+    <rect x="462" y="452" width="320" height="58" rx="6"/>
+    <rect x="110" y="544" width="320" height="58" rx="6"/>
+    <rect x="462" y="544" width="320" height="58" rx="6"/>
+    <rect x="110" y="636" width="320" height="58" rx="6"/>
+    <rect x="462" y="636" width="320" height="58" rx="6"/>
+  </g>
+  <g font-family="Segoe UI, Arial" font-size="18" fill="#334155">
+    <text x="126" y="488">Annual Income: 76,000</text>
+    <text x="478" y="488">Loan Amount: 18,500</text>
+    <text x="126" y="580">Debt To Income: 0.31</text>
+    <text x="478" y="580">Credit History: 92 months</text>
+    <text x="126" y="672">Interest Rate: 12.4%</text>
+    <text x="478" y="672">Purpose: Debt Consolidation</text>
+  </g>
+  <rect x="110" y="724" width="672" height="54" rx="6" fill="#0f766e"/>
+  <text x="382" y="758" font-family="Segoe UI, Arial" font-size="20" font-weight="900" fill="#ffffff">Run Risk Score</text>
+  <rect x="884" y="334" width="484" height="470" rx="8" fill="#ffffff" stroke="#d8dee9"/>
+  <text x="924" y="394" font-family="Segoe UI, Arial" font-size="30" font-weight="900" fill="#14213d">Live Decision</text>
+  <text x="924" y="494" font-family="Segoe UI, Arial" font-size="86" font-weight="900" fill="#0f766e">18.7%</text>
+  <text x="924" y="538" font-family="Segoe UI, Arial" font-size="22" font-weight="800" fill="#5b667a">Band: low | Decision: clear</text>
+  <text x="924" y="610" font-family="Segoe UI, Arial" font-size="20" font-weight="900" fill="#5b667a">Recommended Actions</text>
+  <text x="948" y="654" font-family="Segoe UI, Arial" font-size="20" fill="#334155">Approve</text>
+  <text x="948" y="690" font-family="Segoe UI, Arial" font-size="20" fill="#334155">Eligible for faster document-light workflow</text>
+</svg>
